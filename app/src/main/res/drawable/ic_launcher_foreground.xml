@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#FFF7EC"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D9852E"
+        android:strokeWidth="8"
+        android:strokeAlpha="0.98"
+        android:strokeLineCap="round"
+        android:pathData="M73,16C47,14 26,32 24,55C22,78 40,94 65,94" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F0C58C"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.78"
+        android:strokeLineCap="round"
+        android:pathData="M75,87C54,91 35,79 33,58C32,43 40,30 53,23" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6B351C"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M77,84C91,71 94,49 83,32" />
+
+    <!-- Left Dollu Kunitha inspired drummer -->
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M39,30a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M35,33a4,4 0,1 0,8 0a4,4 0,1 0,-8 0" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M45,23a4,4 0,1 0,8 0a4,4 0,1 0,-8 0" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M38,36C29,42 29,59 38,66L51,66C58,56 55,40 47,36z" />
+    <path
+        android:fillColor="#FFF7EC"
+        android:fillAlpha="0.92"
+        android:pathData="M34,45a10,7 0,1 0,20 0a10,7 0,1 0,-20 0M38,45a6,4 0,1 1,12 0a6,4 0,1 1,-12 0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF7EC"
+        android:strokeWidth="1.3"
+        android:strokeAlpha="0.86"
+        android:strokeLineCap="round"
+        android:pathData="M36,39L51,52M51,39L36,52M41,26L48,23M42,34L36,48M47,35L55,50" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M36,39L26,47L29,51L40,44zM52,39L61,33L64,36L55,45zM39,64L31,82L37,84L45,66zM49,64L57,79L62,76L54,65z" />
+
+    <!-- Right folk dancer -->
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M65,30a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M69,22a3.5,3.5 0,1 0,7 0a3.5,3.5 0,1 0,-7 0" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M68,35C60,44 58,58 65,68C73,69 81,64 83,55C78,44 75,38 68,35z" />
+    <path
+        android:fillColor="#4B2413"
+        android:pathData="M66,36L58,19L54,22L62,41zM73,36L84,18L88,21L78,43zM66,67L58,84L64,87L72,68zM77,64L88,76L92,71L82,59z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF7EC"
+        android:strokeWidth="1.35"
+        android:strokeAlpha="0.86"
+        android:strokeLineCap="round"
+        android:pathData="M62,39L77,63M71,36L64,64M61,52L80,47M56,24L61,22M84,21L88,18" />
+
+    <!-- Grain accent on the right -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D9852E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M86,73C91,61 93,47 90,34" />
+    <path
+        android:fillColor="#D9852E"
+        android:pathData="M88,60C84,58 82,55 83,52C87,52 90,55 88,60zM90,52C86,50 84,47 85,44C89,45 92,48 90,52zM91,44C87,42 86,39 87,36C91,37 93,40 91,44zM88,67C84,65 82,62 83,59C87,59 90,62 88,67z" />
+</vector>
