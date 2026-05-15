@@ -1,182 +1,188 @@
-# 🎭 Kalavidara Balaga
+Kalavidara Balaga App
 
-> Preserving Karnataka’s Folk Culture Through Technology
-
-Kalavidara Balaga is an Android application designed to connect Karnataka folk artists with people looking to book traditional cultural performances for events, festivals, and celebrations. The platform helps artists showcase their talent digitally while making it easier for customers to discover and book authentic folk performances.
+A Klotlin-based cultural artist booking platform that helps users discover, connect with, and book traditional artists and performers for events and programs. The application provides an organized system for artist management, booking inquiries, communication, and event coordination.
 
 ---
 
-## ✨ Features
+# Problem Statement
 
-### 👥 Authentication & User Roles
-- Secure Firebase Authentication
-- Customer Login & Registration
-- Artist Login & Registration
-- Role-based navigation system
+Many talented traditional artists and cultural performers struggle to get proper visibility and organized booking opportunities. Event organizers also face difficulties in finding and contacting artists efficiently.
 
-### 🎨 Artist Module
-- Create and edit artist profiles
-- Upload performance/gallery images
-- Showcase folk art forms and districts
-- Manage availability and pricing
-- Accept or reject booking inquiries
-- Direct messaging with customers
+The **Kalavidara Balaga App** solves this problem by providing a centralized platform where:
 
-### 🛒 Customer Module
-- Browse Karnataka folk artists
-- Search artists by category and location
-- View artist profiles and galleries
-- Send booking requests
-- Save favorite artists
-- Review and rate performances
-
-### 💬 Additional Functionalities
-- Real-time chat system
-- Firebase cloud storage integration
-- Modern Material 3 UI
-- Responsive Jetpack Compose design
-- Booking inquiry management
+- Users can explore artist profiles
+- Organizers can send booking inquiries
+- Artists can manage requests
+- Communication becomes easier and more professional
 
 ---
 
-# 🏗️ Built With
+# Features
 
-## 🚀 Frontend
-- Kotlin
-- Jetpack Compose
-- Material 3
-- Navigation Compose
+## User Features
 
-## 🔥 Backend & Database
-- Firebase Authentication
-- Firebase Firestore
-- Firebase Storage
-- Firebase Analytics
+- User Registration & Login
+- Browse Artist Profiles
+- Search Artists
+- View Artist Details
+- Send Booking Inquiries
+- Event Date Selection
+- Direct Communication with Artists
 
-## 📦 Libraries Used
-- Coil Compose
-- Coroutines
-- ViewModel
-- LiveData / State Management
+## Artist Features
 
----
+- Artist Dashboard
+- Accept or Reject Booking Requests
+- Manage Inquiries
+- Profile Management
+- Availability Updates
+- Messaging Support
 
-# 📂 Project Structure
-
-```bash
-Kalavidara-Balaga/
-│
-├── app/
-│   ├── src/main/java/
-│   ├── ui/
-│   ├── screens/
-│   ├── navigation/
-│   ├── firebase/
-│   ├── models/
-│   └── utils/
-│
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-```
-
----
-
-# ⚙️ Installation Guide
-
-## 1️⃣ Clone Repository
-
-```bash
-git clone https://github.com/your-username/Kalavidara-Balaga.git
-```
-
-## 2️⃣ Open in Android Studio
-
-Open the project folder using Android Studio.
-
-## 3️⃣ Setup Firebase
-
-Create a Firebase project and enable:
+## Admin/Backend Features
 
 - Firebase Authentication
-- Firestore Database
-- Firebase Storage
+- Cloud Firestore Database Integration
+- Real-time Data Handling
+- Secure User Management
 
-Then place your:
+---
+
+# Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| Jetpack Compose UI | Frontend Mobile App |
+| Kotlin | Programming Language |
+| Firebase Authentication | User Login & Signup |
+| Cloud Firestore | Database |
+| Firebase Storage | Media/File Storage |
+| Material UI | App Interface |
+
+---
+
+# Folder Structure
 
 ```bash
-google-services.json
+lib/
+│
+├── screens/          # Application screens/pages
+├── widgets/          # Reusable UI components
+├── services/         # Firebase and backend services
+├── models/           # Data models
+├── assets/           # Images and static resources
+├── utils/            # Utility/helper functions
+└── main.dart         # App entry point
 ```
 
-inside:
+---
+
+# Installation & Setup
+
+## Clone Repository
 
 ```bash
-app/
+git clone https://github.com/Prem0100/Kalavidara-Balaga-App.git
 ```
 
-## 4️⃣ Sync Gradle
+## Navigate to Project Folder
 
-Allow Gradle to download all dependencies.
+```bash
+cd Kalavidara-Balaga-App
+```
 
-## 5️⃣ Run the Application
+## Install Dependencies
 
-Connect a physical device or emulator and run the project.
+```bash
+flutter pub get
+```
 
----
+## Run Application
 
-# 🎯 Objective of the Project
-
-The main objective of Kalavidara Balaga is to digitally empower Karnataka’s traditional folk artists by providing them with:
-
-- Better visibility
-- Easier booking opportunities
-- Digital communication tools
-- Cultural preservation support
-
-The application bridges the gap between traditional art and modern technology.
+```bash
+flutter run
+```
 
 ---
 
-# 🌟 Karnataka Folk Art Forms Supported
+# Firebase Configuration
 
-- Dollu Kunitha
-- Yakshagana
-- Veeragase
-- Kamsale
-- Pooja Kunitha
-- Goravara Kunitha
-- Nandi Dhwaja
-- Bhootha Aradhane
+1. Create a Firebase project
+2. Enable Firebase Authentication
+3. Enable Cloud Firestore
+4. Add Android/iOS app configuration
+5. Replace Firebase configuration files in the project
 
 ---
 
-# 🔮 Future Enhancements
+# Screenshots
 
-- 💳 Online Payment Gateway
-- 🔔 Push Notifications
-- 🌐 Multi-language Support
-- 📍 Live Location Tracking
-- 🧠 AI-based Artist Recommendations
-- 👨‍💼 Admin Dashboard
-- 📅 Real-time Availability Calendar
+## Login Screen
+<img width="369" height="800" alt="WhatsApp Image 2026-05-15 at 3 53 51 PM (1)" src="https://github.com/user-attachments/assets/a7b29d82-4412-4817-bda4-ca24ff969e2d" />
 
----
 
-# 👨‍💻 Developer
+## Home Screen
+<img width="369" height="800" alt="WhatsApp Image 2026-05-15 at 3 54 26 PM (1)" src="https://github.com/user-attachments/assets/b2dba841-bb67-45f7-93e2-8a051af5c7c1" />
 
-## A PREM 
 
-Android Developer | Kotlin Enthusiast | Firebase Developer
+## Artist Dashboard
+<img width="369" height="800" alt="WhatsApp Image 2026-05-15 at 3 54 42 PM" src="https://github.com/user-attachments/assets/26d106bc-36be-4c3f-9dd3-62d677c80591" />
 
----
 
-# 📜 License
-
-This project is developed for educational, cultural, and community development purposes.
+## Booking Inquiry Screen
+<img width="369" height="800" alt="WhatsApp Image 2026-05-15 at 3 43 38 PM" src="https://github.com/user-attachments/assets/ee3bd86a-404c-4389-9f97-5abd99e39811" />
 
 ---
 
-# ⭐ Support
+# Key Functionalities
 
-If you found this project helpful, give it a ⭐ on GitHub and support Karnataka folk culture ❤️
+- Artist booking workflow
+- Inquiry management system
+- Event scheduling
+- Firebase-based authentication
+- Real-time database integration
+- User-friendly mobile interface
+
+---
+
+# Future Improvements
+
+- Online Payment Integration
+- Push Notifications
+- Live Chat System
+- Multi-language Support
+- Artist Ratings & Reviews
+- Event History Tracking
+- Advanced Search Filters
+
+---
+
+# Build Confidence
+
+This project includes:
+
+- Proper Kotlin project structure
+- Firebase integration
+- Dependency configuration via `pubspec.yaml`
+- Modular code organization
+- Multiple reusable components
+
+---
+
+# Git Development Practice
+
+The project was developed using incremental commits and modular feature implementation to maintain proper version control and project organization.
+
+---
+
+# Author
+
+## A PREM
+
+GitHub:  
+https://github.com/Prem0100
+
+---
+
+# License
+
+This project is licensed under the MIT License.
